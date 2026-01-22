@@ -1,0 +1,52 @@
+# Config files with sensitive data
+config/config.php
+config/database.production.php
+config/app.production.php
+
+# SSH Keys
+*.pem
+
+# Screenshots and images
+Screenshot*.png
+WhatsApp Image*.jpeg
+
+# Data files
+*.csv
+*.docx
+
+# SQL dumps (keep database/ folder)
+pgb_berkarya.sql
+
+# Backup folders
+backup_original/
+
+# Uploads folder (user uploaded files)
+uploads/
+
+# Logs
+*.log
+logs/
+
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+
+# Composer (if used)
+vendor/
+
+# Node modules (if used)
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Backup files
+*.bak
+*.backup
+*~

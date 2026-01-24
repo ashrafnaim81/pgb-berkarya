@@ -2,11 +2,19 @@
 
 ## Quick Reference
 
-### AWS Deployment
+### VPS Hostinger Deployment
 ```bash
-# IP: 13.250.201.197
-# Path: /opt/bitnami/apache/htdocs/pgb-berkarya/
-scp -i "./LightsailDefaultKey-ap-southeast-1 (5).pem" <file> bitnami@13.250.201.197:/opt/bitnami/apache/htdocs/pgb-berkarya/<path>
+# Domain: pgb-berkarya.tsan.tech
+# IP: 72.62.70.20
+# Path: /var/www/pgb-berkarya/
+# SSH: ssh root@72.62.70.20
+
+# Single file
+scp <file> root@72.62.70.20:/var/www/pgb-berkarya/<path>
+
+# Sync all (recommended)
+rsync -avz --exclude='config/database.php' --exclude='uploads/' --exclude='.git/' \
+  /Applications/XAMPP/xamppfiles/htdocs/pgb-berkarya/ root@72.62.70.20:/var/www/pgb-berkarya/
 ```
 
 ### Session Architecture
